@@ -1,11 +1,11 @@
-<h2>👋 Olá! Seja bem-vindo(a) ao meu perfil no GitHub :) </h2>
+<h2>👋 Hello! Welcome to my GitHub profile :)</h2>
 
- <p>Me chamo Thiago, atualmente trabalho com Python (FastAPI+Langchain+Langraph).
-   Aqui você irá encontrar várias das coisas que produzi nos últimos anos, que vão desde Agentes de IA feitos em Python
-   até aplicativos Mobile feitos em Flutter. Sinta-se a vontade para navegar no meu mundo!
+ <p>My name is Thiago, and I currently work with Python (FastAPI + Langchain + Langraph).
+Here you'll find several of the things I've created over the past few years, ranging from AI agents built in Python
+to mobile apps built in Flutter. Feel free to explore my world!
 </p>
 
-<h4>Bora se conectar?</h4>
+<h4>Let's connect?</h4>
 <p><a href="https://www.linkedin.com/in/thiago-dias-149b7626a/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" height=25></a>
 <a href = "mailto:thiagodias.contact@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a> </p>
 
