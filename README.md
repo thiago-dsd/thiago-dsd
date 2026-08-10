@@ -21,15 +21,6 @@ Software Engineer with 3+ years shipping production backends and AI-powered prod
 
 Built at **[Estren](https://estren.tech)**, my independent software studio.
 
-### 🧩 Selected work
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [fastfood-core-api](https://github.com/thiago-dsd/fastfood-core-api) | Core ordering API for a meal-ordering platform | Go, Fiber, PostgreSQL |
-| [fastfood-agent-api](https://github.com/thiago-dsd/fastfood-agent-api) | LLM agent service that takes orders in natural language | Python, FastAPI, LangGraph |
-| [fastfood-frontend](https://github.com/thiago-dsd/fastfood-frontend) | Customer-facing ordering interface | TypeScript, Next.js |
-| [white-label-store-management](https://github.com/thiago-dsd/white-label-store-management) | Rebrandable store-operations CRUD with full MVC | Spring Boot |
-
 ### 🛠️ Stack
 
 **Backend** Go (Fiber, GORM) · Java (Quarkus) · Python (FastAPI) · REST · WebSockets · SSE · Hexagonal / Clean Architecture<br>
@@ -40,7 +31,3 @@ Built at **[Estren](https://estren.tech)**, my independent software studio.
 ### 💬 Let's talk
 
 Open to remote **backend**, **full-stack** and **AI engineering** roles — reach me at [thiagodias.contact@gmail.com](mailto:thiagodias.contact@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/thiago-dias-149b7626a/).
-
-<br>
-
-<img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=thiago-dsd&show_icons=true">
