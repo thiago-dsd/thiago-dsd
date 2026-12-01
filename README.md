@@ -26,6 +26,11 @@ Built at **[Estren](https://estren.tech)**, my independent software studio.
 **[InsightFin](https://insightfin.app)**: a personal finance platform with an AI Financial Coach, submitted to the Microsoft Agents League @ AI Skills Fest 2026. Multi-turn agent on Azure AI Foundry with 14 tools and no LLM in the mutation path. Quarkus + FastAPI + Angular, ~198 automated tests.<br>
 **Keelo**: a language-learning app that turns unknown words into AI-enriched flashcards, with Anki import/export. Go + Flutter on the same hexagonal foundation as Zelo.
 
+### 🧭 Previously
+
+**Cogniia**: Go APIs and WebSockets, LLM features with LangChain/LangGraph, and a payment gateway migration delivered in under two weeks with zero downtime.<br>
+**New School**: production Flutter app, plus an in-house Angular WhatsApp platform that cut messaging costs by ~70%.
+
 ### 🛠️ Stack
 
 **Backend** Go (Fiber, GORM) · Java (Quarkus) · Python (FastAPI) · REST · WebSockets · SSE · Hexagonal / Clean Architecture<br>
